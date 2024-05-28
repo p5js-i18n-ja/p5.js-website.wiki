@@ -62,7 +62,6 @@ Fork・プルリクエスト(PR)の方法については、以下の記事など
 | Name            | Link                                                                                                                                      |
 | --------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | プロジェクトWiki<br>(このページ)         | p5.js i18n-ja https://github.com/p5js-i18n-ja/p5.js-website/wiki <br>ウェブサイトやSNSでご紹介いただける場合には、これを使って頂けますと幸いです。|
-|
 | Git Repository  | repository: https://github.com/p5js-i18n-ja/p5.js-website <br> i18n-ja branch: https://github.com/p5js-i18n-ja/p5.js-website/tree/i18n/ja |
 | Testing Website | https://p5js-i18n-ja.pages.dev/ja/ |
 
