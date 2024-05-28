@@ -12,7 +12,6 @@
 * [[はじめてのGit|GitHowTo]]
 
 ### リンク
-* [Discordコミュニティ](https://discord.gg/eAypr2BaMU)
 * [Gitリポジトリ](https://github.com/p5js-i18n-ja/p5.js-website)
 * [最新成果物](https://p5js-i18n-ja.pages.dev/ja/)
 * [Twitter](https://twitter.com/p5js_i18n_ja)
