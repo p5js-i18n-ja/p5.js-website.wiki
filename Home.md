@@ -69,7 +69,7 @@ Fork・プルリクエスト(PR)の方法については、以下の記事など
 
 # Contact
 
-取り急ぎのご質問などは [p5js-i18n-jaのX](https://twitter.com/p5js_i18n_ja) にご連絡ください。  
+取り急ぎのご質問などは [p5js-i18n-jaのX](https://x.com/p5js_i18n_ja) にご連絡ください。  
 
 
 ## *旧バージョンについて
