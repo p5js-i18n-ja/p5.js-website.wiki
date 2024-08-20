@@ -8,14 +8,14 @@ p5.jsウェブサイトの日本語訳プロジェクトに興味を持ってく
 このプロジェクトは p5.js公式ウェブサイト https://p5js.org の日本語翻訳をおこなっています。  
 https://github.com/processing/p5.js-website をフォークし、日本語用のファイル群をメンテナンスしています。
 
-最新成果物はこちらです: https://p5js-i18n-ja.pages.dev/ja/
+最新成果物はこちらです: https://p5js-ja.pages.dev
 
-このプロジェクトは一時的なプロジェクトです。  
-プロジェクトの成果物は公式ウェブサイトにマージされることを目標としています。
+このプロジェクトは、成果物を **p5.js公式サイトの日本語版として機能させ、最新に保ち続ける** ことを目的としています。
 
 どなたでも参加いただけます！  
 プルリクエスト、よろしくお願いします！  
-会話や決定事項が必要な場合は下記の Discord にご参加くださいませ。
+また、本プロジェクトの運営やメンテナンスにご協力いただける方もお待ちしております。  
+会話や決定事項が必要な場合は、本リポジトリの Issues / Disccusions / Projects をご活用くださいませ。
 
 ## Overview
 
@@ -62,15 +62,20 @@ Fork・プルリクエスト(PR)の方法については、以下の記事など
 | Name            | Link                                                                                                                                      |
 | --------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | プロジェクトWiki<br>(このページ)         | p5.js i18n-ja https://github.com/p5js-i18n-ja/p5.js-website/wiki <br>ウェブサイトやSNSでご紹介いただける場合には、これを使って頂けますと幸いです。|
-| Git Repository  | repository: https://github.com/p5js-i18n-ja/p5.js-website <br> i18n-ja branch: https://github.com/p5js-i18n-ja/p5.js-website/tree/i18n/ja |
-| Testing Website | https://p5js-i18n-ja.pages.dev/ja/ |
+| Git Repository  | repository: https://github.com/p5js-i18n-ja/p5.js-website (i18n-ja branch) |
+| Website | https://p5js-ja.pages.dev/ |
 
 ---
 
 # Contact
 
-取り急ぎのご質問などは [Twitter](https://twitter.com/p5js_i18n_ja) にご連絡ください。  
+取り急ぎのご質問などは [p5js-i18n-jaのX](https://twitter.com/p5js_i18n_ja) にご連絡ください。  
 
+
+## *旧バージョンについて
+旧バージョンのリポジトリはこちらです: https://github.com/p5js-i18n-ja/p5.js-website-legacy
+
+2023年5月のプロジェクト立ち上げ当初は「プロジェクトの成果物は公式ウェブサイトにマージされることを目標」としておりましたが、公式サイト側のリニューアル＋公式サイトの Education Resources に旧バージョンが「日本語版のリソース」としてリンク掲載いただけましたので、本プロジェクトの目的を「マージ」ではなく「独立した日本語版」に変更しました。
 
 ---
 
@@ -80,9 +85,7 @@ Fork・プルリクエスト(PR)の方法については、以下の記事など
 This project is a Japanese translation of the official p5.js website https://p5js.org.  
 It forks https://github.com/processing/p5.js-website and maintains a set of files for Japanese.
 
-This is a temporary project.  
-The goal is to have the project deliverables merged into the official website.
-
-Everyone is welcome to participate!  
-Pull requests, please!  
-Please join us on the Discord below if you need to have a conversation or make a decision.
+https://p5js-ja.pages.dev is a fork of https://p5js.org .  
+This is the Japanese version of p5.js website   
+(Translation work in progress).  
+Contributors wanted!  
